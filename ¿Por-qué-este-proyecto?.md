@@ -1,0 +1,1 @@
+Este repositorio surge para facilitar un método de trabajo colaborativo entre los miembros del equipo y así desarrollar el proyecto propuesto. La idea de realizar una labor de investigación en materia de Salud Planetaria viene dada desde la asignatura "Fuentes de Datos Biomédicas Y Web Semántica" que se imparte en nuestra titulación. 
