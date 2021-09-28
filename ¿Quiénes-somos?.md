@@ -1,0 +1,1 @@
+Somos Beatriz Amo Nestares. Víctor Barcina Muñoz y Samuel Lozano Juárez, tres alumnos del grado en Ingeniería de la Salud de la Universidad de Burgos. 
